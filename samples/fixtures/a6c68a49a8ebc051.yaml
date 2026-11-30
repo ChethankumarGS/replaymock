@@ -1,0 +1,13 @@
+signature: a6c68a49a8ebc05189fa5be659f3115bfde9b95d5b28d4a8c8c13327ca3c62d1
+recorded_at: "2026-11-30T10:35:25Z"
+request:
+    method: GET
+    path: /health
+    headers:
+        Accept: '*/*'
+response:
+    status: 200
+    headers:
+        Content-Type: application/json
+        Server: BaseHTTP/0.6 Python/3.10.12
+    body: '{"status": "ok"}'
