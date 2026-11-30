@@ -1,0 +1,5 @@
+/replaymock
+fixtures/
+*.test
+*.out
+.DS_Store
