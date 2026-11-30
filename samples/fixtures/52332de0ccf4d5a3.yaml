@@ -1,0 +1,15 @@
+signature: 52332de0ccf4d5a342b356b402eea7526217dc393056899f305bc84cd6f16a28
+recorded_at: "2026-11-30T10:35:25Z"
+request:
+    method: POST
+    path: /orders
+    headers:
+        Accept: '*/*'
+        Content-Type: application/json
+    body: '{"item":"book","qty":2}'
+response:
+    status: 201
+    headers:
+        Content-Type: application/json
+        Server: BaseHTTP/0.6 Python/3.10.12
+    body: '{"order_id": "ord_9f2", "status": "created"}'
