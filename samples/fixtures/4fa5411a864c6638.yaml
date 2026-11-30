@@ -1,0 +1,15 @@
+signature: 4fa5411a864c66385067d2091095b051036785cb406bda314d93a7d34beacf4d
+recorded_at: "2026-11-30T10:35:25Z"
+request:
+    method: GET
+    path: /users/42
+    query:
+        include: plan
+    headers:
+        Accept: '*/*'
+response:
+    status: 200
+    headers:
+        Content-Type: application/json
+        Server: BaseHTTP/0.6 Python/3.10.12
+    body: '{"id": 42, "name": "Ada", "plan": "pro"}'
